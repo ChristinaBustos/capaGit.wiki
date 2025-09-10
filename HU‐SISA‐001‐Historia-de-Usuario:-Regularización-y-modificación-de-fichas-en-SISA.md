@@ -49,7 +49,7 @@ El candidato aceptado debe registrarse en:
 ## Notas Técnicas
 - **Tablas involucradas**:  
   - `Candidato`  
-  - `ComplementoCandidatoTCU`  
+  - `ComplementoCandidatoTSU`  
   - `AlumnoAceptado`  
   - `HistorialGrupos`  
   - `Usuarios`  
